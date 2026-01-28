@@ -1,0 +1,20 @@
+[
+  {
+    "id": "admin_001",
+    "name": "Lucky Ugochukwu",
+    "email": "lucky.admin@example.com",
+    "password": "Lucky@2026!"
+  },
+  {
+    "id": "admin_002",
+    "name": "Grace Okafor",
+    "email": "grace.admin@example.com",
+    "password": "Grace@2026!"
+  },
+  {
+    "id": "admin_003",
+    "name": "Chinedu Adeleke",
+    "email": "chinedu.admin@example.com",
+    "password": "Chinedu@2026!"
+  }
+]
